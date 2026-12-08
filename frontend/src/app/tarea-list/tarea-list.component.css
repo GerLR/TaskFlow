@@ -1,0 +1,86 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.campo input,
+.campo textarea {
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.campo-check {
+  margin-bottom: 12px;
+}
+
+button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 10px;
+}
+
+.tarea {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 0;
+}
+
+.tarea:last-child {
+  border-bottom: none;
+}
+
+.tarea-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.estado {
+  font-size: 0.85rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.estado.completada {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.descripcion {
+  margin: 6px 0 4px;
+  color: #475569;
+}
+
+.fecha {
+  color: #64748b;
+}
