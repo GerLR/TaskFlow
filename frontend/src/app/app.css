@@ -1,0 +1,10 @@
+.container {
+  max-width: 680px;
+  margin: 32px auto;
+  padding: 0 16px;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
