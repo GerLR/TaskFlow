@@ -1,4 +1,4 @@
-CREATE DATABASE IF NOT EXISTS taskflow_db
+CREATE DATABASE IF NOT EXISTS taskflow_db;
 
 USE taskflow_db;
 
